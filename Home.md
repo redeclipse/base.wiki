@@ -1,0 +1,1 @@
+[![Build Status](https://semaphoreapp.com/api/v1/projects/3892bd22-0645-49d0-92aa-d6684c83c69c/345416/badge.png)](https://semaphoreapp.com/red-eclipse/base)
