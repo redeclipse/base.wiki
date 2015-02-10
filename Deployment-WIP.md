@@ -4,7 +4,7 @@ The deployment structure is designed to keep the Red Eclipse base minimal and WW
 
 Each shell/batch script will:
  * Determine if the user is running the *stable* or *devel* branch (eg. check for '.git'), or *source* in order to compile themselves. The variable REDECLIPSE_BRANCH is set/checked.
- * Determine the current deployment of the branch. The variable REDECLIPSE_VERSION is set/checked (cache/<branch>.txt). Format: `%Y%m%d%H%M%S` (eg. '201502090601').
+ * Determine the current deployment of the branch. The variable REDECLIPSE_VERSION is set/checked (`cache/<branch>.txt`). Format: `%Y%m%d%H%M%S` (eg. '201502090601').
  * Query the WWW for the current deployment of the branch: Retrieve: `http://redeclipse.net/files/<branch>/version.txt`
  * Compare the contents, and if there is a newer (numerically greater) deployment, download it.
 
