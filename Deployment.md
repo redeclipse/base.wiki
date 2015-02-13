@@ -3,9 +3,11 @@
 The deployment structure is designed to keep the Red Eclipse base minimal and WWW storage at a minimum.
 
 Minimal WWW setup (`/files/<branch>/`), only newest files available:
- * version.txt: The deployment version.
  * windows.zip: The binaries for Windows x86/amd64.
  * linux.tar.bz2: The binaries for GNU/Linux x86/amd64.
+ * version.txt: The deployment version.
+ * commit.txt: The hash of the commit in 'base' this is linked to.
+ * data.txt: The hash of the commit in 'data' this is linked to.
 
 The update script:
  * Determines if the user is running the *stable* or *devel* branch (eg. check for '.git'), or *source* in order to compile themselves. The variable REDECLIPSE_BRANCH is set/checked.
